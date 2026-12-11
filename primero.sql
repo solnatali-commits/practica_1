@@ -1,1 +1,2 @@
-CREATE DATABASE libros;
+CREATE DATABASE IF NOT EXISTS libros;
+USE libros;
