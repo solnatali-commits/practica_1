@@ -18,5 +18,7 @@ VALUES
         ('978-0-7432-7356-5', 'El Código Da Vinci', 489, 2, 'digital'),
         ('978-1-56619-909-4', 'Matar a un Ruiseñor', 281, 7, 'fisico');
 
-SELECT * FROM catalogo_libros;
+SELECT * FROM catalogo_libros;#elegir run selected query o ctrl+ e 2 veces
+
+
 
