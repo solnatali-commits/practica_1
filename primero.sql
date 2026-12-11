@@ -12,6 +12,11 @@ CREATE TABLE IF NOT EXISTS catalogo_libros(
 
 INSERT INTO catalogo_libros (isbn, titulo, paginas, stock, formato) 
 VALUES
-    ("9789875666511", "Rebelión en la granja", 144, 5, "fisico"),
-    ('9780451524935', '1984', NULL, DEFAULT, 'digital');
+        ('978-3-16-148410-0', 'El Gran Gatsby', 180, 5, 'fisico'),
+        ('978-0-14-044913-6', 'Cien Años de Soledad', 417, 3, 'digital'),
+        ('978-0-452-28423-4', '1984', 328, 10, 'fisico'),
+        ('978-0-7432-7356-5', 'El Código Da Vinci', 489, 2, 'digital'),
+        ('978-1-56619-909-4', 'Matar a un Ruiseñor', 281, 7, 'fisico');
+
+SELECT * FROM catalogo_libros;
 
