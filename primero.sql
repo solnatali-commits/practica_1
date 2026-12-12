@@ -20,5 +20,15 @@ VALUES
 
 SELECT * FROM catalogo_libros;#elegir run selected query o ctrl+ e 2 veces
 
+UPDATE catalogo_libros
+SET stock = 15, paginas = 10
+WHERE id_libro = 18;
+
+UPDATE catalogo_libros
+SET stock = stock - 3
+WHERE id_libro = 21;
+
+SELECT * FROM catalogo_libros;
+
 
 
