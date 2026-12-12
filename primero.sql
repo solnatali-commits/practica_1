@@ -30,5 +30,11 @@ WHERE id_libro = 21;
 
 SELECT * FROM catalogo_libros;
 
+SELECT titulo, stock, formato
+FROM catalogo_libros
+ORDER BY stock DESC
+LIMIT 2;
+
+
 
 
