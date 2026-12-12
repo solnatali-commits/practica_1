@@ -35,6 +35,9 @@ FROM catalogo_libros
 ORDER BY stock DESC
 LIMIT 2;
 
+DELETE FROM catalogo_libros
+WHERE id_libro = 18;
 
+SELECT * FROM catalogo_libros;
 
 
